@@ -47,11 +47,11 @@ Built because I was tired of guessing what to tailor for each application — I 
 
 ## Screenshot
 
-*(Add a screenshot of the app here once deployed — drag an image into this README on GitHub and it'll embed automatically)*
+<img width="582" height="820" alt="image" src="https://github.com/user-attachments/assets/95dc3ff8-10b3-45b0-a2f7-71e297424605" />
 
 ## Live demo
 
-*(Add your Streamlit Community Cloud link here once deployed)*
+* https://cvjobmatchanalyzer.streamlit.app/ *
 
 ## Why I built this
 
@@ -60,4 +60,4 @@ As part of my transition into Data Analytics, I wanted hands-on experience integ
 ## Author
 
 **Nasreen Khalid** — Data Analyst | Riyadh, Saudi Arabia
-[LinkedIn](#) · [GitHub](#)
+[LinkedIn]https://www.linkedin.com/in/nasreen-shehzad-aa098425/ · [GitHub](#)
